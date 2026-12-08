@@ -23,6 +23,6 @@ Support on other emulators is limited, based on the subset of GameShark codes th
 These codes have undergone some testing but are not guaranteed to work under all circumstances. No bugs have been reported at this time, but I posit that the anti-crack code may cause problems when saving or using the atlas, in certain levels. The impact of anti-crack effects are quite significant, so use these codes at your own risk.
 
 ### Known Bugs
-The Remove Anti-Crack code crashes if saving while entering or in the Sorceress. A patch is underway.
+The Remove Anti-Crack code may have subtle problems in menus or with a memory card.
 
 Please report bugs via GitHub issues or Discord, or via a pull request fixing the issue. Please be aware that I am providing these "as is" - I will attempt to fix bugs if I can, but as this is a hobby, I cannot always prioritize these issues.
